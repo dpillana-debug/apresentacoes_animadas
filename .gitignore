@@ -1,0 +1,11 @@
+# Conteúdo da pessoa e dos clientes NUNCA sobe
+entrada/*
+!entrada/LEIA-ME.md
+apresentacoes/*
+!apresentacoes/_galeria/
+apresentacoes/_galeria/qa/
+node_modules/
+*.mp4
+*.mov
+.env
+.env.*

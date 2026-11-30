@@ -1,0 +1,3 @@
+{ "name": "inectar-apresentacoes-motor", "private": true, "type": "module",
+  "description": "Só para o QA automático (opcional). O motor da apresentação não precisa de instalação.",
+  "dependencies": { "playwright-core": "^1.49.0" } }

@@ -1,0 +1,57 @@
+/* =========================================================
+   TOKENS DA MARCA — Inectar
+   Base: design system editorial (branco, ink, hero escuro, pílulas).
+   ÚNICA mudança: o acento/primária é o laranja Inectar.
+   Para outra marca: troque só este arquivo (e os SVGs de /marca).
+   Nunca escreva um hex solto nos slides: use var(--token).
+   ========================================================= */
+:root{
+  /* Marca */
+  --primary:#EC661C;          /* laranja Inectar (fim do gradiente do manual) */
+  --primary-active:#C9500F;   /* pressionado; também texto-link sobre fundo claro (4,5:1) */
+  --primary-disabled:#F5C9AE;
+  --on-primary:#0A0B0D;       /* texto sobre o laranja: escuro = 6:1. Branco daria 3,2:1 (reprova). */
+  --gold:#FAB619;             /* início do gradiente. SÓ ilustração, nunca botão nem texto */
+  --grad:linear-gradient(100deg,#FAB619 0%,#EC661C 100%);
+
+  /* Superfícies */
+  --canvas:#FFFFFF;
+  --surface-soft:#F7F7F7;
+  --surface-strong:#EEF0F3;
+  --surface-dark:#0A0B0D;
+  --surface-dark-elevated:#16181C;
+
+  /* Texto */
+  --ink:#0A0B0D;
+  --body:#5B616E;
+  --muted:#7C828A;
+  --muted-soft:#A8ACB3;
+  --on-dark:#FFFFFF;
+  --on-dark-soft:#A8ACB3;
+
+  /* Linhas */
+  --hairline:#DEE1E6;
+  --hairline-soft:#EEF0F3;
+
+  /* Semântica (só cor de texto, nunca fundo de botão) */
+  --up:#05B169;
+  --down:#CF202F;
+  --tbd:#B7791F;              /* campo "a preencher" (âmbar) */
+  --tbd-bg:#FFF6E0;
+
+  /* Forma */
+  --r-xs:4px; --r-sm:8px; --r-md:12px; --r-lg:16px; --r-xl:24px; --r-pill:100px; --r-full:9999px;
+
+  /* Espaço (base 4) */
+  --s-1:4px; --s-2:8px; --s-3:12px; --s-4:16px; --s-5:20px; --s-6:24px; --s-8:32px; --s-12:48px; --s-section:96px;
+
+  /* Tipo: Inter (400 display, 600 títulos) e JetBrains Mono em todo número */
+  --f-ui:"Inter",-apple-system,system-ui,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  --f-mono:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;
+
+  /* Sombra: um nível só */
+  --shadow:0 4px 12px rgba(0,0,0,.04);
+
+  /* Movimento (um easing para tudo) */
+  --ease:cubic-bezier(.22,.8,.24,1);
+}
